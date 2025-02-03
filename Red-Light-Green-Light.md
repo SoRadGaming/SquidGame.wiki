@@ -12,3 +12,5 @@ All commands below are /sqsetup _arenaname_ games redLightGreenLight <DataSet>
 8. Setting `lightSwitchMin` and `lightSwitchMax`, pass in a number like a time-limit, this results in the random time (in seconds) between `lightSwitchMin` and `lightSwitchMax`, and dictates how long players will have green/redlight for.
 
 Game Red Light Green Light Should be all done!
+### Example Arena
+![7285bbea9360434f6a5ca09ded10c50e033e3e33](https://github.com/user-attachments/assets/dae85134-13bd-41c4-9a33-13f5246a6db3)
