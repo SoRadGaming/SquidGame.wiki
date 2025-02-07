@@ -12,7 +12,7 @@ All commands below are /sqsetup _arenaname_ games glassSteppingStones <DataSet>
 8. Select the `glassZone` with the wand, YOU MUST USE 2x2 PLATFORM SIZES WITH 2X2 SPACING, SELECT BOTTOM LEFT BLOCK FROM FIRST PLATFORM ON THE LEFT (Left Click) then point two with the wand is the last right platform top right block (RIGHT CLICK), below is an image to help. NOTE: MUST BE ATLEAST 3 Platforms.
 
 ### Example Platforms (Green is Point 1, Blue is Point 2)
-![platofrm guide](https://github.com/user-attachments/assets/26cb5fce-9600-40d7-8aed-5bd84a66c46b)
+![Platofrm Guide](https://github.com/user-attachments/assets/d1085f8e-00fe-4116-87e1-c73039b5bb43)
 
 Note 2: Don't worry about too many platforms, only the amount of players left will be the number of fake platforms, so if your arena has 16 but only 3 players are left, only the first 3 have a 50/50 chance, the rest are all safe.
 
