@@ -3,7 +3,7 @@ Make sure to check each game setup for more detail but first let's make the aren
 You must be OP, use `/sqsetup create arenaname`
 
 1. `/sqsetup arenaname maxPlayers <value>` max players in the arena
-2. `/sqsetup arenaname MinPlayers <value>` min players in the arena (must be this value or larger for games to start)
+2. `/sqsetup arenaname minPlayers <value>` min players in the arena (must be this value or larger for games to start)
 3. `/sqsetup arenaname intermissionTime <value>` time in seconds between games
 4. `/sqsetup arenaname endGameTime <value>` time in seconds for the games finally (NOT USED BUT MUST BE SET)
 5. `/sqsetup arenaname startGamesTimer <value>` time in seconds for the games to start once min players have been met
